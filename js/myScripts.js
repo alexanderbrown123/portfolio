@@ -37,7 +37,7 @@ filterBtns.forEach(function (button) {
 // Live search as you type
 searchBox.addEventListener('input', updateProjects);
 
-// Reset button in the empty state
+// Reset button 
 resetBtn.addEventListener('click', function () {
   searchBox.value = '';
   category = 'all';
@@ -62,7 +62,7 @@ form.addEventListener('submit', function (event) {
 
   if (!form.checkValidity()) {
     const firstInvalid = form.querySelector(':invalid');
-    if (firstInvalid) firstInvalid.focus();   // jump to the first problem
+    if (firstInvalid) firstInvalid.focus();   
     return;
   }
 
