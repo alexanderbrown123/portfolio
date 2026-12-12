@@ -1,0 +1,140 @@
+/* Font  */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Links */
+a {
+  color: #a4161a;
+}
+a:hover {
+  color: #7a0f12;
+}
+
+/* Navbar link hover  */
+.nav-link:hover,
+.nav-link.active {
+  color: #f1a7a9 !important;
+}
+
+/* Red buttons */
+.btn-primary {
+  background-color: #a4161a;
+  border-color: #a4161a;
+}
+.btn-primary:hover,
+.btn-primary:active {
+  background-color: #7a0f12 !important;
+  border-color: #7a0f12 !important;
+}
+
+/* Red outline buttons  */
+.btn-outline-primary {
+  color: #a4161a;
+  border-color: #a4161a;
+}
+.btn-outline-primary:hover,
+.btn-outline-primary:active {
+  color: #fff !important;
+  background-color: #a4161a !important;
+  border-color: #a4161a !important;
+}
+
+/* Red badge (work placement dates) */
+.text-bg-primary {
+  background-color: #a4161a !important;
+}
+
+/* Hero */
+.hero {
+  background-color: #1b1b1e;
+  color: #fff;
+  padding: 5rem 0;
+}
+.hero .text-secondary {
+  color: #f1a7a9 !important;          /* soft red for "HI, I'M" */
+}
+.hero .btn-outline-secondary {
+  color: #fff;
+  border-color: #fff;
+}
+.hero .btn-outline-secondary:hover {
+  background-color: #fff;
+  color: #1b1b1e;
+}
+.hero-photo {
+  object-fit: cover;
+  border: 5px solid #a4161a;          /* red ring around the photo */
+}
+
+/* Stats strip */
+.stats-strip {
+  background-color: #1b1b1e;
+  border-top: 1px solid #333;
+  padding: 1.5rem 0;
+}
+.stat-number {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #f1a7a9;
+}
+.stat-label {
+  font-size: 0.9rem;
+  color: #d9d9d9;
+}
+
+/* Sections  */
+.section {
+  padding: 4.5rem 0;
+}
+.section:nth-of-type(odd) {
+  background-color: #f7f7f8;           /* light grey on every other section */
+}
+.section-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 1.75rem;
+  margin-bottom: 2rem;
+  padding-left: 0.75rem;
+  border-left: 5px solid #a4161a;      /* red bar beside each heading */
+}
+
+/* Education accordion: open year in red */
+.accordion-button:not(.collapsed) {
+  color: #a4161a;
+  background-color: #fbeaea;
+}
+
+/* Skills */
+.progress-bar {
+  background-color: #a4161a;
+}
+
+/* Experience */
+.timeline-item {
+  margin-bottom: 2rem;
+}
+
+/* Cards  */
+.card {
+  border-top: 4px solid #a4161a;       /* red strip on top of each card */
+}
+.hobby-card {
+  transition: transform 0.7s ease-in-out;
+}
+.hobby-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Footer */
+footer {
+  background-color: #1b1b1e;
+  color: #fff;
+}
+footer a {
+  color: #f1a7a9;
+}
+footer a:hover {
+  color: #fff;
+}

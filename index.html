@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alexander Brown · Portfolio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script defer src="js/myScripts.js"></script>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" >
+
+  <!-- Navbar -->
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">Alexander Brown</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navLinks" aria-controls="navLinks"
+              aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navLinks">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+    <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="row align-items-center gy-4">
+
+        
+        <div class="col-md-4 text-center order-md-2">
+          <img src="images/profile.png" class="rounded-circle img-fluid hero-photo"
+               width="260" height="260" alt="Photo of Alexander Brown">
+        </div>
+
+        <!-- Text -->
+        <div class="col-md-8 order-md-1">
+          <p class="text-uppercase fw-semibold text-secondary mb-1">Hi, I'm</p>
+          <h1 class="display-4 fw-bold">Alexander Brown</h1>
+          <p class="lead">Final year Computing student at TU Dublin with an interest in cloud infrastructure and web development</p>
+
+          <div class="d-flex flex-wrap gap-2 mt-4">
+            <a href="#projects" class="btn btn-primary btn-lg">See my projects</a>
+                        <button type="button" class="btn btn-outline-secondary btn-lg"
+                    data-bs-toggle="modal" data-bs-target="#contactModal">Contact info</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <section class="stats-strip">
+    <div class="container">
+      <div class="row text-center gy-3">
+        <div class="col-6 col-md-3">
+          <p class="stat-number mb-0">3.4</p>
+          <p class="stat-label mb-0">Year 3 GPA</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <p class="stat-number mb-0">8 months</p>
+          <p class="stat-label mb-0">Work placement</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <p class="stat-number mb-0">3</p>
+          <p class="stat-label mb-0">Projects</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <p class="stat-number mb-0">2</p>
+          <p class="stat-label mb-0">Clouds: AWS and Azure</p>
+        </div>
+      </div>
+    </div>
+  </section>
+    <!-- About --> 
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About me</h2>
+
+      <div class="row gy-4">
+        <!-- Main text -->
+        <div class="col-lg-7">
+          <p>I'm a final-year Computing student at TU Dublin. I'm most interested in cloud computing. This year I've worked with Microsoft Azure and Terraform to set up cloud storage and security rules as code.</p>
+          <p>I also enjoy building websites, and this portfolio was built with HTML, Bootstrap and JavaScript. I like solving problems and seeing how systems fit together behind the scenes.</p>
+          <p>I'm looking for a graduate role or internship in cloud or IT infrastructure, where I can keep learning and work as part of a team.</p>
+        </div>
+
+        <!-- Quick facts -->
+        <div class="col-lg-5">
+          <ul class="list-group">
+            <li class="list-group-item"><strong>Based in:</strong> Dublin</li>
+            <li class="list-group-item"><strong>Course:</strong> Computing, TU Dublin</li>
+            <li class="list-group-item"><strong>Year:</strong> 4th year</li>
+            <li class="list-group-item"><strong>Looking for:</strong> Graduate role / internship</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Education -->
+  <section id="education" class="section">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <p class="mb-4"><strong>BSc in Computing</strong>  TU Dublin  2023–2027</p>
+
+      <div class="accordion" id="eduAccordion">
+
+        
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#year4" aria-expanded="true" aria-controls="year4">
+              Year 4 · 2026–2027
+            </button>
+          </h3>
+          <div id="year4" class="accordion-collapse collapse show" data-bs-parent="#eduAccordion">
+            <div class="accordion-body">
+              <table class="table table-hover mb-0">
+                <thead>
+                  <tr><th>Module</th><th>Grade</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Operating Systems and DevOps</td><td>In progress</td></tr>
+                  <tr><td>Final Year Project</td><td>In progress</td></tr>
+                  <tr><td>Data Visualisation – UX</td><td>In progress</td></tr>
+                  <tr><td>Enterprise</td><td>In progress</td></tr>
+                  <tr><td>Ethics</td><td>In progress</td></tr>
+                  <tr><td>Private Cloud Architecture</td><td>In progress</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Year 3 -->
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#year3" aria-expanded="false" aria-controls="year3">
+              Year 3 · 2025–2026
+            </button>
+          </h3>
+          <div id="year3" class="accordion-collapse collapse" data-bs-parent="#eduAccordion">
+            <div class="accordion-body">
+                <table class="table table-hover mb-0">
+                <thead>
+                  <tr><th>Module</th><th>Grade</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Public Cloud Architecture</td><td>A2</td></tr>
+                  <tr><td>Digital Transformation</td><td>A2</td></tr>
+                  <tr><td>Advanced Routing and Switching</td><td>B1</td></tr>
+                  <tr><td>Operating Systems</td><td>B3</td></tr>
+                  <tr><td>Big Data Technologies</td><td>B3</td></tr>
+                  <tr><td>Experiential Learning (work placement)</td><td>Pass</td></tr>
+                </tbody>
+              </table>
+            
+            </div>
+          </div>
+        </div>
+    </div>
+    </div>
+  </section>
+    <!-- Projects -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+
+      <!-- Controls -->
+      <div class="row g-3 align-items-end mb-3">
+        <div class="col-md-6">
+          <div class="btn-group flex-wrap" role="group" aria-label="Filter projects">
+            <button class="btn btn-primary" data-filter="all">All</button>
+            <button class="btn btn-outline-primary" data-filter="web">Web</button>
+            <button class="btn btn-outline-primary" data-filter="cloud">Cloud</button>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <label for="projectSearch" class="form-label">Search projects</label>
+          <input id="projectSearch" class="form-control" type="search">
+        </div>
+      </div>
+
+      <p id="resultCount" class="text-secondary" role="status" aria-live="polite"></p>
+
+      <!-- Cards -->
+      <div class="row g-4">
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="cloud"
+             data-search="final year project terraform aws azure security backup accountancy cloud year 4">
+          <div class="card h-100">
+            <div class="card-body">
+              <span class="badge text-bg-secondary mb-2">Year 4</span>
+              <h3 class="h5 card-title">Final Year project</h3>
+              <p class="card-text">A small accountancy firm built its AWS and Azure setup by hand, and it has security mistakes and no tested backup.
+                I'm putting it all into code so it can be checked, fixed, rebuilt and backed up automatically.</p>
+              <span class="badge rounded-pill text-bg-light border">Terraform</span>
+              <span class="badge rounded-pill text-bg-light border">AWS</span>
+              <span class="badge rounded-pill text-bg-light border">Azure</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="web"
+             data-search="taxi booking website sql database table year 2">
+          <div class="card h-100">
+            <div class="card-body">
+              <span class="badge text-bg-secondary mb-2">Year 2</span>
+              <h3 class="h5 card-title">Taxi booking website</h3>
+              <p class="card-text">A taxi booking website built in VS Code and connected to SQL tables that store the customers, drivers and bookings.</p>
+              <span class="badge rounded-pill text-bg-light border">HTML</span>
+              <span class="badge rounded-pill text-bg-light border">CSS</span>
+              <span class="badge rounded-pill text-bg-light border">SQL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="web"
+             data-search="pc shop computer store website html css year 1">
+          <div class="card h-100">
+            <div class="card-body">
+              <span class="badge text-bg-secondary mb-2">Year 1</span>
+              <h3 class="h5 card-title">PC Shop Website</h3>
+              <p class="card-text">An online shop website for selling computers, with product pages showing specs and prices.</p>
+              <span class="badge rounded-pill text-bg-light border">HTML</span>
+              <span class="badge rounded-pill text-bg-light border">CSS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="noResults" class="text-center py-4 d-none">
+        <p class="mb-2">No projects match your search.</p>
+        <button id="resetFilters" class="btn btn-outline-secondary btn-sm">Reset filters</button>
+      </div>
+      </div>
+  </section>
+    <!-- Experience -->
+  <section id="experience" class="section">
+    <div class="container">
+      <h2 class="section-title">Work placement &amp; experience</h2>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <span class="badge text-bg-primary mb-2">Jan 2026 – AUG 2026 : 8 month span</span>
+          <h3 class="h5 mb-1">IT Intern Department of Agriculture, Food and the Marine </h3>
+          <p class="mb-0">Six-month Year 3 work placement, then <strong>offered an extra two months</strong>.</p>
+        </div>
+
+       </div>
+    </div>
+  </section>
+    <!-- Skills & Achievements  --->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title">Skills &amp; achievements</h2>
+
+      <div class="row g-5">
+
+        <!-- Skills -->
+        <div class="col-md-6">
+          <h3 class="h5 mb-3">Technical skills</h3>
+
+          <p class="mb-1">Cloud (AWS &amp; Azure)</p>
+          <div class="progress mb-3" role="progressbar" aria-label="Cloud"
+               aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 80%">80%</div>
+          </div>
+
+          <p class="mb-1">Infrastructure as Code (Terraform)</p>
+          <div class="progress mb-3" role="progressbar" aria-label="Terraform"
+               aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 70%">70%</div>
+          </div>
+
+          <p class="mb-1">Networking (routing &amp; switching)</p>
+          <div class="progress mb-3" role="progressbar" aria-label="Networking"
+               aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 70%">70%</div>
+          </div>
+
+          <p class="mb-1">HTML, CSS &amp; Bootstrap</p>
+          <div class="progress mb-3" role="progressbar" aria-label="HTML, CSS and Bootstrap"
+               aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 70%">70%</div>
+          </div>
+
+          <p class="mb-1">SQL &amp; databases</p>
+          <div class="progress mb-3" role="progressbar" aria-label="SQL"
+               aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 60%">60%</div>
+          </div>
+
+          <h3 class="h6 mt-4 mb-2">Tools</h3>
+          <span class="badge rounded-pill text-bg-light border">AWS</span>
+          <span class="badge rounded-pill text-bg-light border">Azure</span>
+          <span class="badge rounded-pill text-bg-light border">Terraform</span>
+          <span class="badge rounded-pill text-bg-light border">Linux</span>
+          <span class="badge rounded-pill text-bg-light border">Git &amp; GitHub</span>
+          <span class="badge rounded-pill text-bg-light border">VS Code</span>
+        </div>
+
+        <!-- Achievements -->
+        <div class="col-md-6">
+          <h3 class="h5 mb-3">Achievements</h3>
+          <ul class="list-group">
+            <li class="list-group-item">⭐️ Offered a two-month extension to my work placement at the Department of Agriculture, Food and the Marine</li>
+            <li class="list-group-item">🧑🏻‍🎓Year 3 GPA of 3.4</li>
+            <li class="list-group-item">☁️ A2 in Public Cloud Architecture</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+    <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Get in touch</h2>
+
+      <div class="row g-5">
+
+        
+        <div class="col-lg-7">
+          <p>Fields marked * are required.</p>
+          <form id="contactForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label" for="fullName">Full name *</label>
+                <input class="form-control" id="fullName" name="fullName" type="text" minlength="2" required>
+                <div class="invalid-feedback">Enter at least 2 characters.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="email">Email *</label>
+                <input class="form-control" id="email" name="email" type="email" required>
+                <div class="invalid-feedback">Enter a valid email, e.g. name@example.com</div>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="subject">Subject *</label>
+                <select class="form-select" id="subject" name="subject" required>
+                  <option value="" selected disabled>Choose</option>
+                  <option>Job opportunity</option>
+                  <option>Internship</option>
+                  <option>General question</option>
+                </select>
+                <div class="invalid-feedback">Choose a subject.</div>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="message">Message *</label>
+                <textarea class="form-control" id="message" name="message" rows="4" minlength="10" required></textarea>
+                <div class="invalid-feedback">Write at least 10 characters.</div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-primary">Send message</button>
+              </div>
+            </div>
+          </form>
+          <div id="formSuccess" class="alert alert-success d-none mt-4" role="status" tabindex="-1"></div>
+        </div>
+
+        <!-- Contact details  -->
+        <aside class="col-lg-5">
+          <h3 class="h5 mb-3">Other ways to connect</h3>
+          <ul class="list-group">
+            <li class="list-group-item">✉️ <a href="mailto:alexanderjohnbrown4@gmail.com">alexanderjohnbrown4@gmail.com</a></li>
+            <li class="list-group-item">💼 <a href="https://www.linkedin.com/in/alexander-brown-6309b32b8" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li class="list-group-item">💻 <a href="https://github.com/alexanderbrown123" target="_blank" rel="noopener">GitHub</a></li>
+            <li class="list-group-item">📍 Dublin, Ireland</li>
+          </ul>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+    <!-- Hobbies -->
+  <section id="hobbies" class="section">
+    <div class="container">
+      <h2 class="section-title">Hobbies &amp; interests</h2>
+
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3">
+          <div class="card h-100 hobby-card">
+            <div class="card-body">
+              <h3 class="h5">⚽ Football</h3>
+              <p class="card-text">I'm an Arsenal supporter. I try to watch all the matches as much as I can.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <div class="card h-100 hobby-card">
+            <div class="card-body">
+              <h3 class="h5">Football cards</h3>
+              <p class="card-text">I enjoy collecting Football cards and trying  to  collect rare ones for my arsenal collection.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <div class="card h-100 hobby-card">
+            <div class="card-body">
+              <h3 class="h5"><span aria-hidden="true">🎬</span> Movies</h3>
+              <p class="card-text">I like watching movies then reviewing them on Letterboxd.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <div class="card h-100 hobby-card">
+            <div class="card-body">
+              <h3 class="h5">🎧 Music</h3>
+              <p class="card-text">I love listening to music  especially when walking my dog or on the bus.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-4">
+    <div class="container">
+      <div class="row gy-4 align-items-start">
+        <div class="col-md-6">
+          <p class="mb-0">&copy; 2026 Alexander Brown</p>
+        </div>
+        <div class="col-md-6 text-end">
+          <a href="#home">Back to top ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="contactModalTitle">Contact information</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p class="mb-2">✉️ <a href="mailto:alexanderjohnbrown4@gmail.com">alexanderjohnbrown4@gmail.com</a></p>
+          <p class="mb-2">💼 <a href="https://www.linkedin.com/in/alexander-brown-6309b32b8" target="_blank" rel="noopener">LinkedIn</a></p>
+          <p class="mb-2">💻 <a href="https://github.com/alexanderbrown123" target="_blank" rel="noopener">GitHub</a></p>
+          <p class="mb-0">📍 Dublin, Ireland</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
